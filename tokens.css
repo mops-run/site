@@ -66,6 +66,11 @@
   --color-chart-series-2: #e84a28;
   --color-chart-series-3: #8a5cff;
   --color-logo-line: #50525a;
+  --color-logo-light-line: #16171d;
+  --color-logo-light-campaigns: #ffc23c;
+  --color-logo-light-audiences: #e84a28;
+  --color-logo-light-assets: #14a3a3;
+  --color-logo-light-reports: #8a5cff;
   --font-family-mono: "JetBrains Mono", ui-monospace, monospace;
   --font-family-sans: Inter, system-ui, sans-serif;
   --font-weight-regular: 400;
