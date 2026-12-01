@@ -122,7 +122,7 @@ button.button { border: 0; cursor: pointer; }
 .badge.ok { border-color: var(--color-badge-ok); color: var(--color-text-ok); }
 .tag {
   padding: 0 var(--size-space-4);
-  border: var(--size-border-width) solid var(--color-badge-purple-text);
+  border: var(--size-border-width) solid var(--color-badge-ai);
   border-radius: var(--size-radius-tag);
   color: var(--color-text-ai);
   font: var(--typography-badge);
@@ -190,9 +190,9 @@ button.button { border: 0; cursor: pointer; }
   background: var(--color-bg-raised);
   font: var(--typography-badge);
 }
-/* Dark initials on the AI color, as text.default on it is 2.4:1 (packages/styles README, Contrast). */
+/* Dark initials on the AI color: text.on-accent passes on text.ai and text.default does not (packages/styles README, Contrast). */
 .avatar.person { background: var(--color-text-ai); color: var(--color-text-on-accent); }
-.avatar.agent { border: var(--size-border-width) solid var(--color-badge-cyan); background: var(--color-bg-page); }
+.avatar.agent { border: var(--size-border-width) solid var(--color-badge-link); background: var(--color-bg-page); }
 .note-meta { color: var(--color-text-muted); }
 .note-meta strong { color: var(--color-text-default); font-weight: var(--font-weight-semibold); }
 

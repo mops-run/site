@@ -54,9 +54,9 @@
   --color-text-version: #ffc23c;
   --color-badge-ok: #3fd35a73;
   --color-badge-danger: #ff7a5c73;
-  --color-badge-cyan: #19c5c573;
-  --color-badge-purple-text: #a98bff73;
-  --color-badge-gold: #ffc23c73;
+  --color-badge-link: #19c5c573;
+  --color-badge-ai: #a98bff73;
+  --color-badge-version: #ffc23c73;
   --color-badge-muted: #9a9ea973;
   --color-subsystem-campaigns: #ffc23c;
   --color-subsystem-audiences: #ff5c38;
