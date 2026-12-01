@@ -126,7 +126,13 @@
       </section>
 
       <section id="dashboard" aria-labelledby="dashboard-heading">
-        <div class="wrap split">
+        <div class="wrap split figure-left">
+          <div class="stack">
+            <p class="comment" aria-hidden="true"># results</p>
+            <h2 id="dashboard-heading">See what each change did</h2>
+            <p class="lead">The agency plots daily spend, impressions, clicks, conversions and CPC for each account, campaign group and campaign.</p>
+            <p class="lead">Each merged proposal can show as a marker, so a CPC change lines up with its commit.</p>
+          </div>
           <figure class="window board" aria-label="Example dashboard">
             <div class="window-bar"><span class="lights" aria-hidden="true"><span></span><span></span><span></span></span><span class="window-title">Agency / ana@example.com</span></div>
             <div class="board-body">
@@ -163,12 +169,6 @@
               </div>
             </div>
           </figure>
-          <div class="stack">
-            <p class="comment" aria-hidden="true"># results</p>
-            <h2 id="dashboard-heading">See what each change did</h2>
-            <p class="lead">The agency plots daily spend, impressions, clicks, conversions and CPC for each account, campaign group and campaign.</p>
-            <p class="lead">Each merged proposal can show as a marker, so a CPC change lines up with its commit.</p>
-          </div>
         </div>
       </section>
 
@@ -229,7 +229,12 @@
       </section>
 
       <section id="history" aria-labelledby="history-heading">
-        <div class="wrap split">
+        <div class="wrap split figure-left">
+          <div class="stack">
+            <p class="comment" aria-hidden="true"># history</p>
+            <h2 id="history-heading">Your Git log is your account history</h2>
+            <p class="lead">Every change is a reviewed commit with its reason in the message. To undo one, <code>git revert</code> it, and the next apply brings LinkedIn back in line.</p>
+          </div>
           <figure class="window" aria-label="Example Git history">
             <div class="window-bar"><span class="lights" aria-hidden="true"><span></span><span></span><span></span></span><span class="window-title">production</span></div>
             <pre class="terminal"><span class="faint">$</span> git log --oneline
@@ -241,11 +246,6 @@
 <span class="faint">$</span> git revert a1b9c3e
 <span class="faint"># the next apply brings the account back in line</span></pre>
           </figure>
-          <div class="stack">
-            <p class="comment" aria-hidden="true"># history</p>
-            <h2 id="history-heading">Your Git log is your account history</h2>
-            <p class="lead">Every change is a reviewed commit with its reason in the message. To undo one, <code>git revert</code> it, and the next apply brings LinkedIn back in line.</p>
-          </div>
         </div>
       </section>
 
