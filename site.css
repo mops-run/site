@@ -269,7 +269,7 @@ button.button { border: 0; cursor: pointer; }
 .terminal .hash { color: var(--color-text-version); }
 .terminal .faint { color: var(--color-text-muted); }
 
-/* Dashboard preview: a static picture of the agency's environment page. */
+/* Dashboard preview: a static picture of The Agency's environment page. */
 .board-body { display: grid; gap: var(--size-space-12); padding: var(--size-space-16); font: var(--typography-label); }
 .board-crumbs { color: var(--color-text-muted); }
 /* The labels in two lines: the period centred, then the left and right axis labels at the plot's edges (README, Dashboard preview). */
