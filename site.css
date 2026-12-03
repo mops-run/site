@@ -122,13 +122,6 @@ button.button { border: 0; cursor: pointer; }
   letter-spacing: var(--typography-badge-letter-spacing);
 }
 .badge.ok { border-color: var(--color-badge-ok); color: var(--color-text-ok); }
-.tag {
-  padding: 0 var(--size-space-4);
-  border: var(--size-border-width) solid var(--color-badge-ai);
-  border-radius: var(--size-radius-tag);
-  color: var(--color-text-ai);
-  font: var(--typography-badge);
-}
 
 .icon { flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 
@@ -192,8 +185,8 @@ button.button { border: 0; cursor: pointer; }
   background: var(--color-bg-raised);
   font: var(--typography-badge);
 }
-/* Dark initials on the AI color: text.on-accent passes on text.ai and text.default does not (packages/styles README, Contrast). */
-.avatar.person { background: var(--color-text-ai); color: var(--color-text-on-accent); }
+/* Dark initials on text.agent: text.on-accent passes on text.agent and text.default does not (packages/styles README, Contrast). */
+.avatar.person { background: var(--color-text-agent); color: var(--color-text-on-accent); }
 .avatar.agent { border: var(--size-border-width) solid var(--color-badge-link); background: var(--color-bg-page); }
 .note-meta { color: var(--color-text-muted); }
 .note-meta strong { color: var(--color-text-default); font-weight: var(--font-weight-semibold); }

@@ -4,10 +4,10 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>mops - GitOps for Marketing</title>
-    <meta name="description" content="mops manages your campaigns on Git. Describe them in YAML, and review every change, by a person or AI, as a pull request before mops applies it." />
+    <meta name="description" content="mops manages your campaigns on Git. Describe them in YAML, and review every change, drafted by you or by mops, as a pull request before mops applies it." />
     <link rel="canonical" href="https://mops.run/" />
     <meta property="og:title" content="mops - GitOps for Marketing" />
-    <meta property="og:description" content="mops manages your campaigns on Git. Describe them in YAML, and review every change, by a person or AI, as a pull request before mops applies it." />
+    <meta property="og:description" content="mops manages your campaigns on Git. Describe them in YAML, and review every change, drafted by you or by mops, as a pull request before mops applies it." />
     <meta property="og:image" content="https://mops.run/og-image.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -40,10 +40,10 @@
           <div class="stack">
             <div aria-hidden="true">
               <p class="comment"># your campaigns on Git</p>
-              <p class="comment"># drafted by you or AI, merged by you</p>
+              <p class="comment"># drafted by you or mops, merged by you</p>
             </div>
             <h1 id="hero-heading">GitOps for Marketing<span class="accent">_</span></h1>
-            <p class="lead">mops manages your campaigns on Git. Describe them in YAML, and add your own copy and images or draft them with AI. You review every change as a pull request, and mops applies it only after you merge.</p>
+            <p class="lead">mops manages your campaigns on Git. Describe them in YAML, and add your own copy and images or let mops draft them. You review every change as a pull request, and mops applies it only after you merge.</p>
             <p class="actions">
               <a class="button primary" href="#tell-me-more">Tell me more</a>
             </p>
@@ -61,7 +61,7 @@
               <div class="diff-line"><span class="ln">2</span><span class="sign"></span><code>recipe:</code></div>
               <div class="diff-line removed"><span class="ln">3</span><span class="sign">-</span><code>  prompt: Spring launch of our analytics product</code></div>
               <div class="diff-line added"><span class="ln">3</span><span class="sign">+</span><code>  prompt: Spring launch of our analytics product, for finance teams</code></div>
-              <div class="diff-line"><span class="ln">4</span><span class="sign"></span><code>  ai: default</code></div>
+              <div class="diff-line"><span class="ln">4</span><span class="sign"></span><code>  model: default</code></div>
             </div>
             <div class="notes">
               <div class="note">
@@ -74,7 +74,7 @@
               <div class="note">
                 <span class="avatar agent" aria-hidden="true"><img src="logo.svg" alt="" width="13" height="16" /></span>
                 <div>
-                  <p class="note-meta"><strong>mops</strong> <span class="tag">AI</span> · v2</p>
+                  <p class="note-meta"><strong>mops</strong> · v2</p>
                   <p class="note-body">Added to the prompt; 1 new candidate in v2.</p>
                 </div>
               </div>
@@ -213,7 +213,7 @@
           <div class="stack">
             <p class="comment" aria-hidden="true"># agents</p>
             <h2 id="agents-heading">You or agents draft, you merge</h2>
-            <p class="lead">Start from a brief, or write the config yourself. Add your own copy and images, or use a recipe to draft them with AI. Comment on a recipe and apply your comments: mops adds them to its prompt and generates new candidates.</p>
+            <p class="lead">Start from a brief, or write the config yourself. Add your own copy and images, or let mops draft them from a recipe. Comment on a recipe and apply your comments: mops adds them to its prompt and generates new candidates.</p>
             <p class="lead">Agents never apply. A person approves and merges every change.</p>
           </div>
           <figure class="panel checklist" aria-label="Example merge checklist">
