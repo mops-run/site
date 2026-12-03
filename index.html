@@ -23,7 +23,13 @@
     <link rel="stylesheet" href="site.css" />
     <script src="site.js" defer></script>
     <script type="application/ld+json">
-      {"@context": "https://schema.org", "@type": "Organization", "name": "mops", "url": "https://mops.run/", "email": "run@mops.run", "logo": "https://mops.run/logo.svg"}
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {"@type": "Organization", "@id": "https://mops.run/#organization", "name": "mops", "url": "https://mops.run/", "email": "run@mops.run", "logo": "https://mops.run/logo.svg"},
+          {"@type": "SoftwareApplication", "@id": "https://mops.run/#software", "name": "mops", "url": "https://mops.run/", "description": "mops manages your campaigns on Git. Describe them in YAML, and review every change, drafted by you or by mops, as a pull request before mops applies it.", "applicationCategory": "DeveloperApplication", "publisher": {"@id": "https://mops.run/#organization"}}
+        ]
+      }
     </script>
   </head>
   <body>
